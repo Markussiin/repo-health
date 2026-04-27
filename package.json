@@ -1,0 +1,26 @@
+{
+  "name": "repo-health",
+  "version": "0.1.0",
+  "description": "A dependency-free repository health scanner for practical maintenance checks.",
+  "type": "module",
+  "bin": {
+    "repo-health": "./bin/repo-health.js"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none",
+    "check": "node --check bin/repo-health.js && node --check src/cli.js && node --check src/scanner.js && node --check src/checks.js && node --check src/reporter.js && node --check src/file-utils.js"
+  },
+  "keywords": [
+    "repository",
+    "health",
+    "cli",
+    "maintenance",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
+
